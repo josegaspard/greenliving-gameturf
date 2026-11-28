@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pasto sintético para casa en México | 365 Verde</title>
-<meta name="description" content="Pasto sintético para jardín, terraza, alberca, perros y niños. Instalación en Querétaro y todo México por el equipo de Game Turf. Cotiza sin costo.">
+<meta name="description" content="Pasto sintético para jardín, terraza, alberca, perros y niños. Instalación en todo México por el equipo de Game Turf. Cotiza sin costo.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://365verde.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="365 Verde">
 <meta property="og:title" content="365 Verde: pasto sintético para tu casa">
-<meta property="og:description" content="Jardín, terraza, alberca, mascotas y niños. Instalación en Querétaro y todo México. Cotización sin costo.">
+<meta property="og:description" content="Jardín, terraza, alberca, mascotas y niños. Instalación en todo México. Cotización sin costo.">
 <meta property="og:image" content="https://365verde.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -85,7 +85,7 @@ p{max-width:62ch}
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--pino)}
 .hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,15,.45) 0%,rgba(10,22,15,0) 22%,rgba(10,22,15,0) 42%,rgba(10,22,15,.78) 100%)}
-.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(40px,7vh,84px);display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:110px;padding-bottom:clamp(40px,7vh,84px);display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
 .hero h1{font-size:clamp(46px,7.6vw,112px);max-width:none;letter-spacing:-.035em;line-height:.96}
 .hero h1 span{display:block;overflow:hidden}
 .hero h1 span b{display:block;font-weight:inherit;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
@@ -105,6 +105,16 @@ p{max-width:62ch}
 .intro .statement + p{margin-top:28px;color:var(--gris)}
 .intro figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
 .intro figcaption{font-size:15px;color:var(--gris);margin-top:12px}
+
+/* Obra real */
+.obra{padding:0 0 clamp(88px,11vw,150px)}
+.obra .head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:clamp(32px,4vw,56px)}
+.obra .head p{max-width:40ch;color:var(--gris)}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px);max-width:980px}
+.vids figure{min-width:0}
+.vids video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:3px;background:var(--piedra)}
+.vids figcaption{font-size:16px;color:var(--gris);margin-top:10px}
+.vids figcaption b{color:var(--tinta);font-weight:600}
 
 /* Espacios */
 .espacios{padding:0 0 clamp(88px,11vw,150px)}
@@ -248,7 +258,7 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
   .facts{grid-template-columns:repeat(3,auto);border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.35);padding-top:20px;gap:16px}
   .intro .wrap,.proceso .wrap,.calc .wrap,.cuidados .wrap,.faq .wrap,.contacto .wrap{grid-template-columns:1fr}
   .proceso .side{position:static}
-  .espacios .head{flex-direction:column;align-items:flex-start}
+  .espacios .head,.obra .head{flex-direction:column;align-items:flex-start}
   .t-jardin,.t-terraza,.t-perros,.t-juegos{grid-column:1/-1;margin-top:0}
   .t-terraza{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:end}
   .t-terraza picture{aspect-ratio:4/5}
@@ -264,6 +274,8 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
   .t-terraza,.t-juegos{grid-template-columns:1fr}
   .t-juegos picture,.t-jardin picture,.t-terraza picture{aspect-ratio:4/3}
   .detalles{grid-template-columns:1fr}
+  .vids{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:64%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+  .vids figure{scroll-snap-align:start}
   #cotiza{grid-template-columns:1fr}
   .hero .ctas .btn{flex:1 1 100%;justify-content:center}
 }
@@ -277,8 +289,8 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://365verde.com/#web","url":"https://365verde.com/","name":"365 Verde","inLanguage":"es-MX","publisher":{"@id":"https://365verde.com/#negocio"}},
 {"@type":"HomeAndConstructionBusiness","@id":"https://365verde.com/#negocio","name":"365 Verde","alternateName":"365 Verde by Game Turf","description":"Línea residencial de Game Turf: venta e instalación de pasto sintético para jardines, terrazas, azoteas, albercas, áreas para perros y juegos infantiles.","url":"https://365verde.com/","logo":"https://365verde.com/logo.png","image":"https://365verde.com/img/og.jpg","telephone":"+52-442-344-5554","email":"alejandrovmz@pastodeportivo.com","address":{"@type":"PostalAddress","streetAddress":"C. Carlos Septién García 16","addressLocality":"Querétaro","addressRegion":"Qro.","postalCode":"76030","addressCountry":"MX"},"geo":{"@type":"GeoCoordinates","latitude":20.58444,"longitude":-100.39006},"areaServed":[{"@type":"City","name":"Querétaro"},{"@type":"Country","name":"México"}],"knowsAbout":["pasto sintético residencial","pasto sintético para perros","pasto sintético en azoteas","instalación de césped artificial"],"parentOrganization":{"@type":"Organization","name":"Game Turf","url":"https://pastodeportivo.com/"}},
-{"@type":"WebPage","@id":"https://365verde.com/#pagina","url":"https://365verde.com/","name":"Pasto sintético para casa en México | 365 Verde","description":"Pasto sintético para jardín, terraza, alberca, perros y niños. Instalación en Querétaro y todo México por el equipo de Game Turf. Cotiza sin costo.","isPartOf":{"@id":"https://365verde.com/#web"},"about":{"@id":"https://365verde.com/#negocio"},"primaryImageOfPage":"https://365verde.com/img/og.jpg","inLanguage":"es-MX","dateModified":"2026-11-28"},
-{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "¿365 Verde y Game Turf son la misma empresa?", "acceptedAnswer": {"@type": "Answer", "text": "365 Verde es la línea residencial de Game Turf. Mismo equipo de instalación y mismos datos de contacto; Game Turf atiende canchas deportivas y 365 Verde jardines, terrazas, albercas y patios de casa."}},{"@type": "Question", "name": "¿Cuánto cuesta poner pasto sintético en una casa?", "acceptedAnswer": {"@type": "Answer", "text": "Según el promedio nacional de Cronoshare (enero de 2026), entre 200 y 550 pesos por m² instalado. El precio real depende de los metros, el suelo, la base y los remates. Game Turf da el número exacto tras ver medidas y fotos, sin costo."}},{"@type": "Question", "name": "¿Cuánto tarda la instalación?", "acceptedAnswer": {"@type": "Answer", "text": "Un jardín típico, dos o tres días de obra. Azoteas o terrenos con desnivel pueden tardar más por el trabajo de base y drenaje."}},{"@type": "Question", "name": "¿Se puede poner sobre concreto o sobre una losa?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, si el firme tiene pendiente y salida de agua. En losa se fija sin perforar el impermeabilizante. Sobre tierra primero se retira la capa suelta y se compacta una base de grava."}},{"@type": "Question", "name": "¿Sirve si tengo perro?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: fibra corta y densa de 20 a 25 mm, respaldo perforado para que drene la orina y un enjuague semanal en la zona de uso. Con varios perros conviene un relleno mineral contra el olor."}},{"@type": "Question", "name": "¿El pasto sintético se calienta?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. En una prueba de la Universidad Estatal de Pensilvania llegó a 68.7 °C, contra 35.2 °C del pasto natural. Mojarlo lo enfría por poco tiempo; en zonas de estar conviene sombra."}},{"@type": "Question", "name": "¿Instalan fuera de Querétaro?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en todo México. Manda la ciudad, los metros aproximados y unas fotos por el formulario o al WhatsApp 442 344 5554."}}]}
+{"@type":"WebPage","@id":"https://365verde.com/#pagina","url":"https://365verde.com/","name":"Pasto sintético para casa en México | 365 Verde","description":"Pasto sintético para jardín, terraza, alberca, perros y niños. Instalación en todo México por el equipo de Game Turf. Cotiza sin costo.","isPartOf":{"@id":"https://365verde.com/#web"},"about":{"@id":"https://365verde.com/#negocio"},"primaryImageOfPage":"https://365verde.com/img/og.jpg","inLanguage":"es-MX","dateModified":"2026-11-28"},
+{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "¿365 Verde y Game Turf son la misma empresa?", "acceptedAnswer": {"@type": "Answer", "text": "365 Verde es la línea residencial de Game Turf. Mismo equipo de instalación y mismos datos de contacto; Game Turf atiende canchas deportivas y 365 Verde jardines, terrazas, albercas y patios de casa."}},{"@type": "Question", "name": "¿Cuánto cuesta poner pasto sintético en una casa?", "acceptedAnswer": {"@type": "Answer", "text": "Según el promedio nacional de Cronoshare (enero de 2026), entre 200 y 550 pesos por m² instalado. El precio real depende de los metros, el suelo, la base y los remates. Game Turf da el número exacto tras ver medidas y fotos, sin costo."}},{"@type": "Question", "name": "¿Cuánto tarda la instalación?", "acceptedAnswer": {"@type": "Answer", "text": "Un jardín típico, dos o tres días de obra. Azoteas o terrenos con desnivel pueden tardar más por el trabajo de base y drenaje."}},{"@type": "Question", "name": "¿Se puede poner sobre concreto o sobre una losa?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, si el firme tiene pendiente y salida de agua. En losa se fija sin perforar el impermeabilizante. Sobre tierra primero se retira la capa suelta y se compacta una base de grava."}},{"@type": "Question", "name": "¿Sirve si tengo perro?", "acceptedAnswer": {"@type": "Answer", "text": "Sí: fibra corta y densa de 20 a 25 mm, respaldo perforado para que drene la orina y un enjuague semanal en la zona de uso. Con varios perros conviene un relleno mineral contra el olor."}},{"@type": "Question", "name": "¿El pasto sintético se calienta?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. En una prueba de la Universidad Estatal de Pensilvania llegó a 68.7 °C, contra 35.2 °C del pasto natural. Mojarlo lo enfría por poco tiempo; en zonas de estar conviene sombra."}},{"@type": "Question", "name": "¿Instalan en mi ciudad?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en todo México. Manda la ciudad, los metros aproximados y unas fotos por el formulario o al WhatsApp 442 344 5554."}}]}
 ]}
 </script>
 </head>
@@ -317,7 +329,7 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
     <ul class="facts">
       <li><strong>2 a 3 días</strong><span>de obra en un jardín típico</span></li>
       <li><strong>Sin riego</strong><span>solo enjuagues ocasionales</span></li>
-      <li><strong>Todo México</strong><span>con base en Querétaro</span></li>
+      <li><strong>Cancha de primer nivel</strong><span>la misma calidad que en canchas profesionales</span></li>
     </ul>
   </div>
 </section>
@@ -325,7 +337,7 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
 <section class="intro">
   <div class="wrap">
     <div class="rv">
-      <p class="statement">365 Verde es la línea residencial de Game Turf: el mismo equipo que construye canchas en Querétaro, ahora en jardines y patios de casa.</p>
+      <p class="statement">365 Verde es la línea residencial de Game Turf: el mismo equipo que construye canchas profesionales, ahora en jardines y patios de casa.</p>
       <p>Cada proyecto empieza midiendo el lugar. Tierra suelta, losa o desnivel: con eso se eligen la altura del pasto, la base y la salida del agua.</p>
     </div>
     <figure class="rv">
@@ -333,8 +345,22 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
         <source type="image/avif" srcset="img/cesped-600.avif 600w, img/cesped-900.avif 900w" sizes="(max-width:960px) 100vw, 40vw">
         <img src="img/cesped-900.webp" srcset="img/cesped-600.webp 600w, img/cesped-900.webp 900w" sizes="(max-width:960px) 100vw, 40vw" alt="Pasto sintético recién instalado junto a un seto" width="900" height="480" loading="lazy">
       </picture>
-      <figcaption>Pasto sintético instalado por Game Turf en Querétaro.</figcaption>
+      <figcaption>Pasto sintético instalado por Game Turf.</figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="obra" id="obra" aria-labelledby="obra-t">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 id="obra-t">Obra real: antes y después</h2>
+      <p>Patio residencial instalado por nuestro equipo.</p>
+    </div>
+    <div class="vids rv">
+      <figure><video src="img/obra-antes.mp4" poster="img/obra-antes.jpg" width="406" height="720" preload="none" muted playsinline controls aria-label="Video del patio antes de la obra: piso de tierra"></video><figcaption><b>Antes.</b> Patio de tierra.</figcaption></figure>
+      <figure><video src="img/obra-despues.mp4" poster="img/obra-despues.jpg" width="402" height="720" preload="none" muted playsinline controls aria-label="Video del mismo patio con el pasto sintético instalado"></video><figcaption><b>Después.</b> El mismo patio con pasto.</figcaption></figure>
+      <figure><video src="img/obra-jardin.mp4" poster="img/obra-jardin.jpg" width="402" height="720" preload="none" muted playsinline controls aria-label="Video de otro jardín terminado con pasto sintético"></video><figcaption><b>Terminado.</b> Otro jardín de casa.</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -459,7 +485,7 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
 <section class="faq" id="preguntas">
   <div class="wrap">
     <div class="rv"><h2>Preguntas frecuentes</h2></div>
-    <div class="rv"><details><summary>¿365 Verde y Game Turf son la misma empresa?</summary><p>365 Verde es la línea residencial de Game Turf. Mismo equipo de instalación y mismos datos de contacto; Game Turf atiende canchas deportivas y 365 Verde jardines, terrazas, albercas y patios de casa.</p></details><details><summary>¿Cuánto cuesta poner pasto sintético en una casa?</summary><p>Según el promedio nacional de Cronoshare (enero de 2026), entre 200 y 550 pesos por m² instalado. El precio real depende de los metros, el suelo, la base y los remates. Game Turf da el número exacto tras ver medidas y fotos, sin costo.</p></details><details><summary>¿Cuánto tarda la instalación?</summary><p>Un jardín típico, dos o tres días de obra. Azoteas o terrenos con desnivel pueden tardar más por el trabajo de base y drenaje.</p></details><details><summary>¿Se puede poner sobre concreto o sobre una losa?</summary><p>Sí, si el firme tiene pendiente y salida de agua. En losa se fija sin perforar el impermeabilizante. Sobre tierra primero se retira la capa suelta y se compacta una base de grava.</p></details><details><summary>¿Sirve si tengo perro?</summary><p>Sí: fibra corta y densa de 20 a 25 mm, respaldo perforado para que drene la orina y un enjuague semanal en la zona de uso. Con varios perros conviene un relleno mineral contra el olor.</p></details><details><summary>¿El pasto sintético se calienta?</summary><p>Sí. En una prueba de la Universidad Estatal de Pensilvania llegó a 68.7 °C, contra 35.2 °C del pasto natural. Mojarlo lo enfría por poco tiempo; en zonas de estar conviene sombra.</p></details><details><summary>¿Instalan fuera de Querétaro?</summary><p>Sí, en todo México. Manda la ciudad, los metros aproximados y unas fotos por el formulario o al WhatsApp 442 344 5554.</p></details></div>
+    <div class="rv"><details><summary>¿365 Verde y Game Turf son la misma empresa?</summary><p>365 Verde es la línea residencial de Game Turf. Mismo equipo de instalación y mismos datos de contacto; Game Turf atiende canchas deportivas y 365 Verde jardines, terrazas, albercas y patios de casa.</p></details><details><summary>¿Cuánto cuesta poner pasto sintético en una casa?</summary><p>Según el promedio nacional de Cronoshare (enero de 2026), entre 200 y 550 pesos por m² instalado. El precio real depende de los metros, el suelo, la base y los remates. Game Turf da el número exacto tras ver medidas y fotos, sin costo.</p></details><details><summary>¿Cuánto tarda la instalación?</summary><p>Un jardín típico, dos o tres días de obra. Azoteas o terrenos con desnivel pueden tardar más por el trabajo de base y drenaje.</p></details><details><summary>¿Se puede poner sobre concreto o sobre una losa?</summary><p>Sí, si el firme tiene pendiente y salida de agua. En losa se fija sin perforar el impermeabilizante. Sobre tierra primero se retira la capa suelta y se compacta una base de grava.</p></details><details><summary>¿Sirve si tengo perro?</summary><p>Sí: fibra corta y densa de 20 a 25 mm, respaldo perforado para que drene la orina y un enjuague semanal en la zona de uso. Con varios perros conviene un relleno mineral contra el olor.</p></details><details><summary>¿El pasto sintético se calienta?</summary><p>Sí. En una prueba de la Universidad Estatal de Pensilvania llegó a 68.7 °C, contra 35.2 °C del pasto natural. Mojarlo lo enfría por poco tiempo; en zonas de estar conviene sombra.</p></details><details><summary>¿Instalan en mi ciudad?</summary><p>Sí, en todo México. Manda la ciudad, los metros aproximados y unas fotos por el formulario o al WhatsApp 442 344 5554.</p></details></div>
   </div>
 </section>
 
@@ -470,7 +496,7 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
       <p class="lead">Mándanos la ciudad, los metros aproximados y, si puedes, unas fotos. La cotización no tiene costo.</p>
       <ul class="vias">
         <li><a class="btn btn-wa" data-ubicacion="contacto" href="https://wa.me/524423445554?text=Hola%2C%20quiero%20cotizar%20pasto%20sint%C3%A9tico%20para%20mi%20casa" target="_blank" rel="noopener">Escribir por WhatsApp</a><span>442 344 5554 · también para mandar fotos</span></li>
-        <li><a data-ubicacion="contacto" href="tel:+524423445554">Llamar al 442 344 5554</a><span>Game Turf, Querétaro</span></li>
+        <li><a data-ubicacion="contacto" href="tel:+524423445554">Llamar al 442 344 5554</a><span>Game Turf</span></li>
         <li><a data-ubicacion="contacto" href="mailto:alejandrovmz@pastodeportivo.com?subject=Cotizaci%C3%B3n%20pasto%20sint%C3%A9tico%20para%20casa">alejandrovmz@pastodeportivo.com</a><span>Por correo</span></li>
       </ul>
     </div>
@@ -482,7 +508,7 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
         <div><label for="f-s">Dónde va el pasto</label>
           <select id="f-s" name="espacio"><option>Jardín o patio</option><option>Terraza o azotea</option><option>Alrededor de la alberca</option><option>Área para perros</option><option>Juegos infantiles</option><option>Varias zonas</option></select></div>
         <div><label for="f-m">Metros aproximados</label><input id="f-m" name="m2" inputmode="decimal" placeholder="Ej. 48"></div>
-        <div class="full"><label for="f-c">Ciudad</label><input id="f-c" name="ciudad" autocomplete="address-level2" placeholder="Ej. Querétaro"></div>
+        <div class="full"><label for="f-c">Ciudad</label><input id="f-c" name="ciudad" autocomplete="address-level2" placeholder="Tu ciudad"></div>
         <div class="full"><label for="f-msg">Algo más que debamos saber</label><textarea id="f-msg" name="your-message" placeholder="Tipo de suelo, si hay perros, fecha que te gustaría…"></textarea></div>
         <div class="hp" aria-hidden="true"><label for="f-hp">No llenar</label><input id="f-hp" name="gt_hp" tabindex="-1" autocomplete="off"></div>
         <p class="err full" id="f-err" role="alert"></p>
@@ -505,11 +531,11 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
       <p>Pasto sintético para casas: jardín, terraza, alberca, mascotas y niños.</p>
     </div>
     <div>
-      <p>C. Carlos Septién García 16<br>Querétaro, Qro. 76030</p>
+      <p>C. Carlos Septién García 16<br>C.P. 76030, Qro.</p>
       <p><a data-ubicacion="pie" href="tel:+524423445554">442 344 5554</a></p>
     </div>
     <div>
-      <p>365 Verde es la línea residencial de Game Turf, la empresa de Querétaro que construye canchas de fútbol, pádel y otros deportes.</p>
+      <p>365 Verde es la línea residencial de Game Turf, la empresa que construye canchas de fútbol, pádel y otros deportes.</p>
       
       <p>Foto principal: Max Vakhtbovych en <a href="https://www.pexels.com/photo/house-with-lawn-7587878/" target="_blank" rel="noopener nofollow">Pexels</a>.</p>
     </div>
@@ -527,8 +553,9 @@ footer .legal{max-width:none;grid-column:1/-1;border-top:1px solid rgba(255,255,
   document.getElementById('yr').textContent=new Date().getFullYear();
 
   /* Cabecera sólida al salir del hero + menú móvil */
-  var top=document.getElementById('top'),hero=document.getElementById('inicio');
-  new IntersectionObserver(function(e){top.classList.toggle('solid',!e[0].isIntersecting);},{rootMargin:'-80px 0px 0px 0px'}).observe(hero);
+  var top=document.getElementById('top');
+  function hdr(){top.classList.toggle('solid',window.scrollY>8);}
+  window.addEventListener('scroll',hdr,{passive:true});hdr();
   var bg=document.getElementById('burger');
   function menu(o){document.body.classList.toggle('menu-open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');}
   bg.onclick=function(){menu(!document.body.classList.contains('menu-open'));};
